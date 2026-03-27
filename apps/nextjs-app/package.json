@@ -74,7 +74,7 @@
     "eslint": "8.57.0",
     "eslint-config-next": "14.2.14",
     "get-tsconfig": "4.7.3",
-    "happy-dom": "15.11.6",
+    "happy-dom": "20.8.8",
     "npm-run-all2": "6.1.2",
     "postcss": "8.4.38",
     "postcss-flexbugs-fixes": "5.0.2",
