@@ -31,7 +31,7 @@
     "@asteasolutions/zod-to-openapi": "6.4.0",
     "@teable/core": "workspace:^",
     "@types/node": "20.9.0",
-    "axios": "1.7.7",
+    "axios": "1.13.5",
     "form-data": "4.0.0",
     "httpsnippet-lite": "3.0.5",
     "openapi-sampler": "1.4.0",
